@@ -1,0 +1,18 @@
+[
+  {
+    "id": "demo-1",
+    "productSlug": "abon-lele-original",
+    "displayName": "Pembeli simulasi 01",
+    "rating": 5,
+    "text": "Ulasan contoh untuk tampilan prototipe; bukan ulasan nyata.",
+    "isDemo": true
+  },
+  {
+    "id": "demo-2",
+    "productSlug": "pastelle",
+    "displayName": "Pembeli simulasi 02",
+    "rating": 4,
+    "text": "Ulasan contoh untuk tampilan prototipe; bukan ulasan nyata.",
+    "isDemo": true
+  }
+]
