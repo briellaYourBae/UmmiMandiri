@@ -78,7 +78,7 @@ Vite membuat hasil build di folder `dist/`. Perintah preview menampilkan hasil b
 
 Data katalog berada di `src/data/products.json`. Untuk setiap produk, perbarui nama, varian, harga, stok, berat, deskripsi, dan path foto berdasarkan informasi yang sudah dikonfirmasi pemilik produk.
 
-Harga dan stok yang saat ini ada di file adalah **data dummy prototipe**, bukan informasi stok atau harga aktual. Sebelum situs dipublikasikan sebagai katalog usaha, ganti dengan data yang sudah disetujui penjual.
+Harga dan stok dalam katalog telah dikonfirmasi oleh penjual. Karena ketersediaan dapat berubah, pembeli sebaiknya mengonfirmasi kembali sebelum memesan.
 
 Foto produk berada di `public/img/`. Path seperti `/img/catalog-abon-lele.jpg` di `products.json` mengarah ke file `public/img/catalog-abon-lele.jpg`. Foto yang dipakai oleh katalog saat ini:
 

@@ -76,13 +76,13 @@ export default function ProductDetailPage() {
                 <dd className="font-semibold">{product.packageSizeCm} cm</dd>
               </div>
               <div className="flex justify-between gap-4 py-4">
-                <dt className="text-stone-600">Stok (data dummy)</dt>
+                <dt className="text-stone-600">Stok</dt>
                 <dd className="font-semibold">{product.stock}</dd>
               </div>
             </dl>
             <div className="mt-7 rounded-xl border border-emerald-950/10 bg-white p-5 sm:p-6">
               <p className="text-sm font-medium text-stone-600">
-                Harga satuan (data dummy)
+                Harga satuan
               </p>
               <p className="font-display mt-1 text-3xl font-semibold">
                 Rp {rupiah.format(product.priceIdr)}

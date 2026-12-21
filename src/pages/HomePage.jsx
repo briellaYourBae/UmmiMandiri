@@ -212,7 +212,8 @@ export default function HomePage() {
             ))}
           </ul>
           <p className="mt-5 text-sm text-stone-600">
-            Harga dan stok pada katalog merupakan data dummy prototipe.
+            Harga dan ketersediaan dapat berubah. Konfirmasi melalui WhatsApp
+            sebelum memesan.
           </p>
         </section>
 

@@ -24,8 +24,9 @@ export default function CatalogPage() {
               Katalog Produk
             </h1>
             <p className="mt-4 max-w-2xl leading-7 text-gray-700">
-              Produk dengan foto kemasan tersedia. Harga dan stok pada halaman
-              ini adalah data dummy prototipe.
+              Produk dengan foto kemasan tersedia. Harga dan stok mengikuti
+              informasi penjual; konfirmasi kembali ketersediaannya sebelum
+              memesan.
             </p>
           </div>
         </header>
