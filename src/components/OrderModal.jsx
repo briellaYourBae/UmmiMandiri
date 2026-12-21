@@ -207,7 +207,7 @@ export default function OrderModal({ products, initialProduct, onClose }) {
               id="shipping-address"
               required
               rows="2"
-              placeholder="Mersi, Purwokerto"
+              placeholder="rt/rw - desa - kecamatan - kabupaten/kota - provinsi"
               value={address}
               onChange={(event) => {
                 setAddress(event.target.value);
