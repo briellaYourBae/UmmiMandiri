@@ -88,7 +88,7 @@ Foto produk berada di `public/img/`. Path seperti `/img/catalog-abon-lele.jpg` d
 - `catalog-pastelle.jpg`
 - `fullprodak-hero.jpg` untuk foto utama beranda
 
-Saat mengganti foto, pastikan nama file dan nilai `image` cocok. Nilai `imageWidth` dan `imageHeight` di data digunakan sebagai dimensi sumber; tampilan kartu menjaga rasio gambar yang seragam. File `fullprodak.jpeg` adalah sumber foto utama; `fullprodak-hero.jpg` merupakan versi yang diperkecil untuk pemuatan web.
+Saat mengganti foto, pastikan nama file dan nilai `image` cocok. Nilai `imageWidth` dan `imageHeight` di data digunakan sebagai dimensi sumber; tampilan kartu menjaga rasio gambar yang seragam. `AbonLele.jpeg` disimpan sebagai foto sumber, sedangkan katalog memakai versi lebih ringan `catalog-abon-lele.jpg`. Foto utama beranda menggunakan `fullprodak-hero.jpg`.
 
 Varian Abon Lele Pedas belum ditampilkan di katalog karena belum ada foto kemasan khusus yang dikonfirmasi. Pengunjung dapat menanyakan varian atau menu lainnya melalui tombol WhatsApp di katalog.
 
