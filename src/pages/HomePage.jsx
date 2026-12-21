@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import products from "../data/products.json";
+import settings from "../data/settings.json";
 import SiteLayout from "../components/SiteLayout.jsx";
 import {
   generateWhatsAppContactLink,
@@ -285,12 +286,12 @@ export default function HomePage() {
                 Instagram, serta lewat titip jual lokal.
               </p>
               <a
-                href="https://www.instagram.com/ummi.mandiri/"
+                href={`https://www.instagram.com/${settings.instagramUsername}/`}
                 target="_blank"
                 rel="noreferrer"
                 className="mt-4 inline-flex min-h-11 items-center font-semibold text-emerald-900 underline decoration-amber-500 underline-offset-4 hover:text-emerald-700 active:text-emerald-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900"
               >
-                Instagram @ummi.mandiri
+                Instagram @{settings.instagramUsername}
                 <span className="sr-only"> (membuka tab baru)</span>
               </a>
               <div className="mt-6">
